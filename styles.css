@@ -85,6 +85,15 @@ a:hover {
   text-transform: uppercase;
 }
 
+.portrait {
+  display: block;
+  width: 140px;
+  height: auto;
+  margin: 0 0 1.15rem;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
 h1,
 h2,
 h3 {
@@ -224,6 +233,10 @@ footer p {
 
   h1 {
     font-size: 1.9rem;
+  }
+
+  .portrait {
+    width: 128px;
   }
 
   .edu-item {
